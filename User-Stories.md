@@ -15,4 +15,10 @@ In order to satisfy the acceptance criteria, the following scenarios need to be 
 * A user who has purchased multiple tickets wishes to re-retrieve their ticket invite link to give to their friend via Telegram
 * A user who has purchased multiple tickets wishes to review which tickets have been claimed yet
 
-# 
+# Prospective visitor scenarios
+
+* A user wishes to quickly learn when and where the event is held
+* A user wishes to review the terms to see if they agree with the rules before they purchase a ticket
+* A user with an NZFurs login wishes to find a means to contact staff to ask a question before they purchase a ticket
+* A user without a login wishes to find a means to contact staff to ask a question before they purchase a ticket
+  * _Does this user need to create a login (to reduce spam)?_
