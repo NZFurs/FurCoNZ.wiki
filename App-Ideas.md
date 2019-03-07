@@ -47,6 +47,10 @@ None of these things will necessarily happen. This is a stretch goal.
       * User reged by staff
       * Staff note added to user
       * User requests another user's details
+* When a new "update" is made, it's done by taking the "seed" JSON and applying every action to it until it is mutated to the result
+  * The next version repeats the above
+* Could possibly broadcast encrypted updates via BTLE in situations where reception sucks
+  * Need to provision encryption keys per device, maybe broadcast message containing message key encrypted with device keys?
 
 ## Example JSON:
 
