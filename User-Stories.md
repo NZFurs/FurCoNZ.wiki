@@ -10,6 +10,10 @@ In order to satisfy the acceptance criteria, the following scenarios need to be 
 * A 18+ parent wishes to attend along with a child who is 13 years old for just a single day
 * A 18+ user wishes to attend along with a friend who is also 18+, however one wants to purchase a sponsor ticket and the other only wants a day pass
 
+# Payment scenarios
+* A user buying ticket(s) wishes to pay by bank transfer
+* A user buying ticket(s) wishes to pay by credit card and does not mind the surcharge
+
 # Attendance Scenarios
 * A user who has selected a ticket wishes to indicate their preference for a vegan menu
 * A user who has redeemed a ticket wishes to highlight their allergy to bee stings
@@ -34,5 +38,6 @@ In order to satisfy the acceptance criteria, the following scenarios need to be 
 # Admin scenarios
 
 * An organiser wishes to view a list of all attendees
+* A treasurer wishes to indicate that a specific order has been paid by bank transfer
 * A registration staff member wishes to check in an 18+ attendee
 * A registration staff member wishes to check in a 16 year old attendee who has a filled in parental slip
