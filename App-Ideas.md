@@ -23,3 +23,27 @@ None of these things will necessarily happen. This is a stretch goal.
   * Photo?
 * Allows staff to see who is off-site (and update this list)
 * Request attendee location? (only available on request, opt-in)
+
+----
+
+# Technical details
+* App needs to work offline due to likely poor reception:
+  * Downloads a "database" of the following things:
+    * Every user info
+      * Rules
+      * Map
+      * Announcements
+      * Events
+    * Staff only info
+      * Attendee list
+      * Off-site attendees list
+      * Staff notes
+      * Staff announcements
+    * User-specific info
+      * Ticket deets
+      * Users in contact list (+ shared deets)
+  * Uploads a list of "actions" for the server to process in order, such as
+      * User heading off-site/coming back
+      * User reged by staff
+      * Staff note added to user
+      * User requests another user's details
