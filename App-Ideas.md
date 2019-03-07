@@ -47,3 +47,69 @@ None of these things will necessarily happen. This is a stretch goal.
       * User reged by staff
       * Staff note added to user
       * User requests another user's details
+
+## Example JSON:
+
+### General messages (sent to all)
+```json
+{
+    "version": 559,
+    "rules": "html",
+    "events":
+    [
+        {
+            "name": "some event",
+            "start": "2020-01-20T15:00:00+1300",
+            "stop": "2020-01-20T16:00:00+1300",
+            "notes": "html"
+        },
+        {
+            "name": "some other event",
+            "start": "2020-01-20T17:00:00+1300",
+            "stop": "2020-01-20T18:00:00+1300",
+            "notes": "html"
+        }
+    ],
+    "annoucements": [
+        {
+            "announced_at": "2020-01-20T17:00:00+1300",
+            "message": "Chicken nuggets are being replaced with an alternative food tonight. Someone let TC into the freezer and they have all disappeared."
+        }
+    ]
+}
+```
+
+### Staff-only JSON
+```json
+// tbd
+```
+
+### User-specific JSON
+```json
+{
+    "my_ticket": {
+        "id": "983297dbc123aef3092",
+        "ticket_id": 3,
+        "furry_name": "Staff Meow"
+    },
+    "contacts":
+    [
+        {
+            "id": "ab9309712bef28912d",
+            "ticket_id": 45,
+            "furry_name": "TC Foxtaur",
+            "detailed_shared":
+            [
+                {
+                    "field": "telegram",
+                    "value": "tcfox"
+                },
+                {
+                    "field": "twitter",
+                    "valuoe": "tcfoxtaur"
+                }
+            ]
+        }
+    ]
+}
+```
