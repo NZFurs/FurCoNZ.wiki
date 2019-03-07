@@ -20,6 +20,7 @@ In order to satisfy the acceptance criteria, the following scenarios need to be 
 
 * A user who has purchased multiple tickets wishes to re-retrieve their ticket invite link to give to their friend via Telegram
 * A user who has purchased multiple tickets wishes to review which tickets have been claimed yet
+* A user who has purchased a ticket wishes to see the event schedule (after it has been released)
 
 # Prospective visitor scenarios
 
