@@ -120,7 +120,7 @@ None of these things will necessarily happen. This is a stretch goal.
 {
     "action": "offsite_update",
     "subject": "a902348dbae45",
-    "timestamp": "2020-02-20T19:05:45+1300"
+    "timestamp": "2020-02-20T19:05:45+1300",
     "params": [
         {
             "key": "status",
