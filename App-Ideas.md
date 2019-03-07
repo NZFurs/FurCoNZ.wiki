@@ -29,7 +29,7 @@ None of these things will necessarily happen. This is a stretch goal.
 # Technical details
 * App needs to work offline due to likely poor reception:
   * Downloads a "database" of the following things:
-    * Every user info
+    * General (any authed attendee) info
       * Rules
       * Map
       * Announcements
@@ -41,7 +41,7 @@ None of these things will necessarily happen. This is a stretch goal.
       * Staff announcements
     * User-specific info
       * Ticket deets
-      * Users in contact list (+ shared deets)
+      * Users in personal contact list (+ their shared deets)
   * Uploads a list of "actions" for the server to process in order, such as
       * User heading off-site/coming back
       * User reged by staff
